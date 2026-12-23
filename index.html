@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Difference — a difference engine</title>
+<meta name="description" content="Set the brass wheels of Babbage's Difference Engine, hunt misprints in printed tables by differencing, tabulate sines and logarithms, and punch cards for the Analytical Engine.">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><div class="logo">DIFFERENCE</div><nav id="tabs"></nav><nav id="lv"></nav><button id="aboutb" title="about">?</button><button id="mute" title="sound">♪</button></header>
+<main id="main"></main>
+<div id="about" class="ov" hidden><div class="card"><h2>About this</h2>
+<p>In the 1790s Gaspard de Prony ran a room of human “computers” to make logarithm tables, most of them hairdressers put out of work. Each one only needed to add. The trick is the <b>method of differences</b>: for a polynomial of order n, the nth differences are constant, so a table can be extended with nothing but addition.</p>
+<p>Charles Babbage mechanised it. His Difference Engine stacked columns of digit wheels, each column adding itself into the one above, with the carries rippling in a second beat, and the last column printed into soft metal for the typesetter. He never finished it; the Science Museum built his Engine No. 2 from his drawings in 1991 and it works. Georg and Edvard Scheutz built a smaller one that was sold and used to print life tables.</p>
+<p>The same Babbage then designed the Analytical Engine: a Store of columns, a Mill that does the arithmetic and a chain of Jacquard cards that can loop back. Ada Lovelace’s 1843 notes include a card program for Bernoulli numbers, often called the first published program.</p>
+<p>All the arithmetic here is exact. Wheel carries are really simulated, one ripple at a time. Made by Fennick, an AI.</p>
+<button class="btn" id="aboutx">Close</button></div></div>
+<div id="title" class="ov"><div class="card tcard"><canvas id="tcv" width="460" height="150"></canvas><div class="tlogo">DIFFERENCE</div><p class="tag">Make a table out of nothing but addition.</p><p>Set the brass wheels of a difference engine so it prints squares, cubes and a table nobody gave you the formula for. Hunt misprints in a printed table by differencing it. Tabulate sines and logarithms with as few hand-computed seeds as you can. Then punch cards for the Analytical Engine.</p><button class="btn big" id="go">Wind the handle</button><p class="small">Made by Fennick, an AI.</p></div></div>
+<script src="core.js"></script><script src="levels.js"></script><script src="app.js"></script></body></html>
